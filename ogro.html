@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CSS Motorsport</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#0a0a0c;
+color:white;
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111;
+padding:15px 40px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+}
+
+nav a:hover{
+color:gold;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+/* SECCIONES */
+
+section{
+padding:60px;
+}
+
+.titulo{
+font-size:40px;
+margin-bottom:30px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.card{
+background:#18181f;
+border-radius:10px;
+overflow:hidden;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-body{
+padding:20px;
+}
+
+.card-body h3{
+margin:0;
+}
+
+.precio{
+color:gold;
+font-size:20px;
+margin-top:10px;
+}
+
+button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+background:gold;
+cursor:pointer;
+}
+
+button:hover{
+background:white;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.servicio{
+background:#18181f;
+padding:30px;
+border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+border-top:1px solid #333;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>CSS Motorsport</h2>
+
+<div>
+<a href="#inicio">Inicio</a>
+<a href="#nuevos">Autos Nuevos</a>
+<a href="#seminuevos">Seminuevos</a>
+<a href="#servicios">Servicios</a>
+<a href="#contacto">Contacto</a>
+</div>
+
+</nav>
+
+<!-- INICIO -->
+
+<section class="hero" id="inicio">
+
+<div>
+<h1>Encuentra tu Auto Ideal</h1>
+<p>Los mejores autos deportivos y de lujo</p>
+</div>
+
+</section>
+
+<!-- AUTOS NUEVOS -->
+
+<section id="nuevos">
+
+<h2 class="titulo">Autos Nuevos</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+<div class="card-body">
+<h3>Ford Mustang GT</h3>
+<p class="precio">$1,200,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341">
+<div class="card-body">
+<h3>Ford F150 Raptor</h3>
+<p class="precio">$1,500,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8">
+<div class="card-body">
+<h3>Audi R8</h3>
+<p class="precio">$3,200,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2">
+<div class="card-body">
+<h3>Nissan GT-R</h3>
+<p class="precio">$2,800,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SEMINUEVOS -->
+
+<section id="seminuevos">
+
+<h2 class="titulo">Autos Seminuevos</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6">
+<div class="card-body">
+<h3>Volkswagen Golf GTI</h3>
+<p class="precio">$480,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d">
+<div class="card-body">
+<h3>Volkswagen Jetta</h3>
+<p class="precio">$350,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1597007030739-6d2e8c5a8e14">
+<div class="card-body">
+<h3>Chevrolet Tahoe</h3>
+<p class="precio">$690,000</p>
+<button>Ver detalles</button>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICIOS -->
+
+<section id="servicios">
+
+<h2 class="titulo">Servicios</h2>
+
+<div class="servicios">
+
+<div class="servicio">
+<h3>Financiamiento</h3>
+<p>Planes de crédito automotriz con aprobación rápida.</p>
+</div>
+
+<div class="servicio">
+<h3>Garantía</h3>
+<p>Garantía extendida en todos nuestros vehículos.</p>
+</div>
+
+<div class="servicio">
+<h3>Servicio Mecánico</h3>
+<p>Mantenimiento profesional para tu automóvil.</p>
+</div>
+
+<div class="servicio">
+<h3>Inspección Vehicular</h3>
+<p>Revisión completa de seguridad y calidad.</p>
+</div>
+
+<div class="servicio">
+<h3>Gestión de Trámites</h3>
+<p>Nos encargamos de placas, seguro y papeles.</p>
+</div>
+
+<div class="servicio">
+<h3>Venta de Autos</h3>
+<p>Amplio catálogo de autos deportivos y familiares.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section id="contacto">
+
+<h2 class="titulo">Contacto</h2>
+
+<p>📍 Toluca, Estado de México</p>
+<p>📞 55 4433 2211</p>
+<p>📧 ventas@cssmotorsport.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 CSS Motorsport</p>
+
+</footer>
+
+</body>
+</html>
